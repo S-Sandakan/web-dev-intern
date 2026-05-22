@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kipit — Fresh Flowers & Bouquets | Premium Floral Delivery</title>
+  <meta name="description" content="Discover stunning hand-crafted bouquets and fresh flower arrangements at Kipit. Same-day delivery available. Perfect for every occasion — birthdays, anniversaries, and celebrations." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#e84c6a',
+            'primary-light': '#f87171',
+            'primary-dark': '#c0354d',
+            accent: '#f9a8b8',
+            dark: '#1a1a2e',
+            'dark-secondary': '#2d2d44',
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+
+<body class="font-body">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-[72px]">
+        <!-- Logo -->
+        <a href="#" class="logo" id="logo">
+          <span class="logo-icon">
+            <i data-lucide="flower-2" class="w-5 h-5"></i>
+          </span>
+          Kipit
+        </a>
+
+        <!-- Nav Links -->
+        <div class="nav-links hidden md:flex items-center gap-8" id="navLinks">
+          <a href="#" class="nav-link">Home</a>
+          <a href="#products" class="nav-link">Shop</a>
+          <a href="#featured" class="nav-link">Featured</a>
+          <a href="#experts" class="nav-link">Florists</a>
+          <a href="#blog" class="nav-link">Blog</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <!-- Nav Icons -->
+        <div class="flex items-center gap-1">
+          <button class="nav-icon" id="searchBtn" aria-label="Search">
+            <i data-lucide="search" class="w-[18px] h-[18px]"></i>
+          </button>
+          <button class="nav-icon" id="wishlistBtn" aria-label="Wishlist">
+            <i data-lucide="heart" class="w-[18px] h-[18px]"></i>
+          </button>
+          <button class="nav-icon relative" id="cartBtn" aria-label="Cart">
+            <i data-lucide="shopping-bag" class="w-[18px] h-[18px]"></i>
+            <span class="cart-badge">3</span>
+          </button>
+          <button class="mobile-menu-btn md:hidden ml-2" id="mobileMenuBtn" aria-label="Toggle menu">
+            <div class="hamburger">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="images/hero-bg.png" alt="Beautiful floral arrangement with pink tulips and pastel Easter eggs" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+      <div class="max-w-lg">
+        <p class="text-primary font-semibold tracking-widest uppercase text-sm mb-3 animate-fade-in-up">Spring Collection 2026</p>
+        <h1 class="animate-fade-in-up delay-100">Happy Mother's Day!</h1>
+        <p class="text-lg text-gray-600 animate-fade-in-up delay-200">
+          Celebrate the most special woman in your life with our hand-crafted bouquets, delivered fresh to her doorstep.
+        </p>
+        <div class="flex flex-wrap gap-4 animate-fade-in-up delay-300">
+          <a href="#products" class="btn-primary">
+            Shop Now
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#featured" class="btn-outline">
+            View Collection
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEW PRODUCTS ========== -->
+  <section id="products" class="section bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title reveal">New Products</h2>
+      <p class="section-subtitle reveal">Freshly picked and carefully curated — our newest arrivals are ready to brighten someone's day.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Product 1 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-new">New</span>
+            <img src="images/product-roses.png" alt="Classic Rose Bouquet" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Classic Rose Bouquet</h3>
+            <div class="product-price">
+              <span class="price-current">$49.99</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(24)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-sale">-20%</span>
+            <img src="images/product-carnations.png" alt="Pink Carnation Bliss" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Pink Carnation Bliss</h3>
+            <div class="product-price">
+              <span class="price-current">$35.99</span>
+              <span class="price-original">$44.99</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+              <span>(18)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-purple-vase.png" alt="Violet Dreams Vase" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Violet Dreams Vase</h3>
+            <div class="product-price">
+              <span class="price-current">$62.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(31)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-new">New</span>
+            <img src="images/product-white-roses.png" alt="White Serenity Jar" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">White Serenity Jar</h3>
+            <div class="product-price">
+              <span class="price-current">$38.50</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+              <span>(12)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROMO BANNER ========== -->
+  <section class="section bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="promo-banner reveal">
+        <img src="images/promo-banner.png" alt="Beautiful floral arrangement scene" />
+        <div class="promo-overlay"></div>
+        <div class="promo-content">
+          <p class="text-accent text-sm font-semibold tracking-widest uppercase mb-2">Special Offer</p>
+          <h3>Surprise Your Loved Ones — Arrange a Bunch for Her</h3>
+          <p>Create a custom bouquet with her favourite blooms. Free gift wrapping on all orders above $75.</p>
+          <a href="#" class="btn-primary">
+            Customize Now
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED ITEMS ========== -->
+  <section id="featured" class="section" style="background: var(--color-bg-warm);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title reveal">Featured Items</h2>
+      <p class="section-subtitle reveal">Our most-loved flowers, handpicked by our expert florists for every special moment.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Featured 1 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-pink-peony.png" alt="Blushing Peony" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Blushing Peony</h3>
+            <div class="product-price">
+              <span class="price-current">$28.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(42)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 2 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-carnations.png" alt="Garden Carnations" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Garden Carnations</h3>
+            <div class="product-price">
+              <span class="price-current">$32.50</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+              <span>(19)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 3 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-sale">-15%</span>
+            <img src="images/product-yellow-tulip.png" alt="Golden Tulip" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Golden Tulip</h3>
+            <div class="product-price">
+              <span class="price-current">$18.99</span>
+              <span class="price-original">$22.50</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(36)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 4 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-white-roses.png" alt="Ivory Elegance" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Ivory Elegance</h3>
+            <div class="product-price">
+              <span class="price-current">$44.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(27)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 5 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-red-bouquet.png" alt="Royal Red Bouquet" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Royal Red Bouquet</h3>
+            <div class="product-price">
+              <span class="price-current">$56.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+              <span>(15)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 6 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-new">Best</span>
+            <img src="images/product-purple-aster.png" alt="Purple Aster Bloom" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Purple Aster Bloom</h3>
+            <div class="product-price">
+              <span class="price-current">$22.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(53)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 7 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/product-pink-rose.png" alt="Soft Pink Rose" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Soft Pink Rose</h3>
+            <div class="product-price">
+              <span class="price-current">$15.99</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span>(44)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured 8 -->
+        <div class="product-card reveal">
+          <div class="product-image">
+            <span class="product-badge badge-sale">-10%</span>
+            <img src="images/product-blue-flower.png" alt="Iris Dream" />
+            <div class="product-actions">
+              <button class="product-action-btn" aria-label="Add to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Quick view"><i data-lucide="eye" class="w-4 h-4"></i></button>
+              <button class="product-action-btn" aria-label="Add to cart"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Iris Dream</h3>
+            <div class="product-price">
+              <span class="price-current">$19.99</span>
+              <span class="price-original">$22.00</span>
+            </div>
+            <div class="product-rating">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+              <span>(21)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIAL BANNER ========== -->
+  <section class="testimonial-banner">
+    <img class="bg-image" src="images/testimonial-bg.png" alt="Floral background" />
+    <div class="testimonial-overlay"></div>
+    <div class="testimonial-content reveal">
+      <div class="quote-icon">❝</div>
+      <blockquote>
+        "Flowers are the music of the ground. From earth's lips spoken without sound, each petal a note of beauty and grace — Kipit brings that magic to your space."
+      </blockquote>
+      <p class="author">— Edwin Curran, Poet &amp; Botanist</p>
+    </div>
+  </section>
+
+  <!-- ========== FLOWER EXPERTS ========== -->
+  <section id="experts" class="section bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title reveal">Flower Experts</h2>
+      <p class="section-subtitle reveal">Meet the passionate florists behind every stunning arrangement we create.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 max-w-4xl mx-auto">
+        <div class="expert-card reveal">
+          <div class="expert-avatar">
+            <img src="images/expert-1.png" alt="Emma Laurent" />
+          </div>
+          <h4>Emma Laurent</h4>
+          <p>Lead Designer</p>
+        </div>
+        <div class="expert-card reveal">
+          <div class="expert-avatar">
+            <img src="images/expert-2.png" alt="Sophie Reed" />
+          </div>
+          <h4>Sophie Reed</h4>
+          <p>Bouquet Stylist</p>
+        </div>
+        <div class="expert-card reveal">
+          <div class="expert-avatar">
+            <img src="images/expert-3.png" alt="Mia Chen" />
+          </div>
+          <h4>Mia Chen</h4>
+          <p>Floral Artist</p>
+        </div>
+        <div class="expert-card reveal">
+          <div class="expert-avatar">
+            <img src="images/expert-4.png" alt="Lily Parker" />
+          </div>
+          <h4>Lily Parker</h4>
+          <p>Garden Specialist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG SECTION ========== -->
+  <section id="blog" class="section" style="background: var(--color-bg-warm);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title reveal">From Our Blog</h2>
+      <p class="section-subtitle reveal">Tips, trends, and floral inspiration to help you celebrate life's beautiful moments.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Blog 1 -->
+        <div class="blog-card reveal">
+          <div class="blog-image">
+            <img src="images/product-roses.png" alt="Fresh flowers on table" />
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" class="w-3.5 h-3.5"></i> May 18, 2026</span>
+              <span><i data-lucide="message-circle" class="w-3.5 h-3.5"></i> 8 comments</span>
+            </div>
+            <h4>How to Keep Fresh Flowers Alive Longer</h4>
+            <p class="blog-excerpt">Discover expert tricks to extend the life of your bouquets — from water temperature to strategic trimming techniques.</p>
+            <a href="#" class="read-more">Read More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="blog-card reveal">
+          <div class="blog-image">
+            <img src="images/product-white-roses.png" alt="Wedding bouquet ideas" />
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" class="w-3.5 h-3.5"></i> May 12, 2026</span>
+              <span><i data-lucide="message-circle" class="w-3.5 h-3.5"></i> 14 comments</span>
+            </div>
+            <h4>Top Wedding Bouquet Trends for 2026</h4>
+            <p class="blog-excerpt">From garden-style cascading arrangements to minimalist single-stem elegance — find your perfect bridal bouquet.</p>
+            <a href="#" class="read-more">Read More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="blog-card reveal">
+          <div class="blog-image">
+            <img src="images/promo-banner.png" alt="Garden arrangement guide" />
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i data-lucide="calendar" class="w-3.5 h-3.5"></i> May 5, 2026</span>
+              <span><i data-lucide="message-circle" class="w-3.5 h-3.5"></i> 6 comments</span>
+            </div>
+            <h4>The Art of Seasonal Flower Arrangement</h4>
+            <p class="blog-excerpt">Learn how to choose the right seasonal blooms and create stunning arrangements that bring nature's beauty indoors.</p>
+            <a href="#" class="read-more">Read More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section id="contact" class="section newsletter">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title reveal">Join The Colorful Bunch!</h2>
+      <p class="section-subtitle reveal">Subscribe for exclusive deals, seasonal inspirations, and early access to our newest collections.</p>
+
+      <form class="newsletter-form reveal" id="newsletterForm" onsubmit="return false;">
+        <input type="email" placeholder="Enter your email address" aria-label="Email address" required id="newsletterEmail" />
+        <button type="submit" id="subscribeBtn">Subscribe</button>
+      </form>
+
+      <p class="text-xs text-center mt-4 reveal" style="color: var(--color-text-light);">
+        No spam, ever. Unsubscribe anytime. 🌸
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Footer Col 1 -->
+        <div>
+          <a href="#" class="logo text-white mb-4 inline-flex">
+            <span class="logo-icon">
+              <i data-lucide="flower-2" class="w-5 h-5"></i>
+            </span>
+            Kipit
+          </a>
+          <p class="text-sm leading-relaxed mt-3" style="color: rgba(255,255,255,0.6);">
+            Bringing joy through nature's most beautiful creations. Hand-crafted bouquets, delivered with love since 2018.
+          </p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="social-icon" aria-label="Facebook"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+            <a href="#" class="social-icon" aria-label="Pinterest"><i data-lucide="bookmark" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+
+        <!-- Footer Col 2 -->
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#" class="footer-link">About Us</a>
+          <a href="#products" class="footer-link">Our Shop</a>
+          <a href="#featured" class="footer-link">Featured Items</a>
+          <a href="#blog" class="footer-link">Blog Posts</a>
+          <a href="#contact" class="footer-link">Contact Us</a>
+        </div>
+
+        <!-- Footer Col 3 -->
+        <div>
+          <h4>Customer Service</h4>
+          <a href="#" class="footer-link">Delivery Information</a>
+          <a href="#" class="footer-link">Returns & Exchanges</a>
+          <a href="#" class="footer-link">Terms & Conditions</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">FAQ</a>
+        </div>
+
+        <!-- Footer Col 4 -->
+        <div>
+          <h4>Get in Touch</h4>
+          <div class="flex items-start gap-3 mb-3">
+            <i data-lucide="map-pin" class="w-4 h-4 mt-1 shrink-0" style="color: var(--color-primary)"></i>
+            <span class="text-sm" style="color: rgba(255,255,255,0.6);">123 Blossom Lane, Flower District, NY 10001</span>
+          </div>
+          <div class="flex items-center gap-3 mb-3">
+            <i data-lucide="phone" class="w-4 h-4 shrink-0" style="color: var(--color-primary)"></i>
+            <span class="text-sm" style="color: rgba(255,255,255,0.6);">+1 (555) 234-5678</span>
+          </div>
+          <div class="flex items-center gap-3 mb-3">
+            <i data-lucide="mail" class="w-4 h-4 shrink-0" style="color: var(--color-primary)"></i>
+            <span class="text-sm" style="color: rgba(255,255,255,0.6);">hello@kipitflowers.com</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="clock" class="w-4 h-4 shrink-0" style="color: var(--color-primary)"></i>
+            <span class="text-sm" style="color: rgba(255,255,255,0.6);">Mon–Sat: 9AM – 7PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-sm" style="color: rgba(255,255,255,0.45);">© 2026 Kipit Flowers. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-sm" style="color: rgba(255,255,255,0.45);">Privacy</a>
+          <a href="#" class="text-sm" style="color: rgba(255,255,255,0.45);">Terms</a>
+          <a href="#" class="text-sm" style="color: rgba(255,255,255,0.45);">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // ---- Navbar scroll effect ----
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ---- Mobile menu toggle ----
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenuBtn.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+
+    // Close mobile menu when clicking a link
+    navLinks.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenuBtn.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // ---- Scroll-triggered reveal animations ----
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          // Add staggered delay for sibling elements
+          const siblings = entry.target.parentElement.querySelectorAll('.reveal');
+          const siblingIndex = Array.from(siblings).indexOf(entry.target);
+          entry.target.style.transitionDelay = `${siblingIndex * 0.08}s`;
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // ---- Back to top button ----
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('visible', window.scrollY > 500);
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ---- Newsletter form interaction ----
+    const newsletterForm = document.getElementById('newsletterForm');
+    const subscribeBtn = document.getElementById('subscribeBtn');
+
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('newsletterEmail').value;
+      if (email) {
+        subscribeBtn.textContent = '✓ Subscribed!';
+        subscribeBtn.style.background = '#10b981';
+        document.getElementById('newsletterEmail').value = '';
+        setTimeout(() => {
+          subscribeBtn.textContent = 'Subscribe';
+          subscribeBtn.style.background = '';
+        }, 3000);
+      }
+    });
+  </script>
+
+</body>
+</html>
